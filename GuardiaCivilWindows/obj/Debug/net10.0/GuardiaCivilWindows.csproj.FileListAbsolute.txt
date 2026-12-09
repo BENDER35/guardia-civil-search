@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/bin/Debug/net10.0/GuardiaCivilWindows
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/bin/Debug/net10.0/GuardiaCivilWindows.deps.json
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/bin/Debug/net10.0/GuardiaCivilWindows.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/bin/Debug/net10.0/GuardiaCivilWindows.dll
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/bin/Debug/net10.0/GuardiaCivilWindows.pdb
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.dll
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/refint/GuardiaCivilWindows.dll
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.pdb
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/GuardiaCivilWindows.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_guardia_ferril/GuardiaCivilWindows/obj/Debug/net10.0/ref/GuardiaCivilWindows.dll
